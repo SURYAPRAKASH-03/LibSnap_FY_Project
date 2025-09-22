@@ -11,19 +11,19 @@ LibSnap is a complete self-service library kiosk system designed to solve the co
 
 ## Core Features
 
-Dual-Mode Kiosk: Easily switch between Borrow and Return modes.
+<b>Dual-Mode Kiosk:</b> Easily switch between Borrow and Return modes.
 
-Multi-Format Scanning:
+<b> Multi-Format Scanning: </b>
 
 Scan student ID and book ISBN barcodes using a webcam.
 
-Use the intelligent "Scan by Cover" feature which uses a YOLOv11n model (which is trained on book covers for book cover detection) and Google's Gemini Vision API when barcodes are damaged.
+<b> Use the intelligent "Scan by Cover" feature </b> which uses a YOLOv11n model (which is trained on book covers for book cover detection) and Google's Gemini Vision API when barcodes are damaged.
 
-Student Web Portal: A full-featured web dashboard where students can sign up, log in, and view their currently borrowed books and return history.
+<b> Student Web Portal: </b> A full-featured web dashboard where students can sign up, log in, and view their currently borrowed books and return history.
 
-Librarian AI Assistant: An integrated chatbot that allows librarians to ask natural language questions about the library's data (e.g., "how many books are overdue?", "Books which are borrowed today?").
+<b> Librarian AI Assistant: </b> An integrated chatbot that allows librarians to ask natural language questions about the library's data (e.g., "how many books are overdue?", "Books which are borrowed today?").
 
-Live Book Tracking: The kiosk UI displays a real-time list of all books currently on loan.
+<b> Live Book Tracking: </b> The kiosk UI displays a real-time list of all books currently on loan.
 
 ## Prerequisites
 
@@ -68,8 +68,8 @@ In the project's root directory, find the .env file. If it doesn't exist, create
 
 Copy the following template into your .env file and fill in your own values.
 
-# --- PostgreSQL Database ---
-# Use the credentials you set up during PostgreSQL installation <br>
+## PostgreSQL Database
+## Use the credentials you set up during PostgreSQL installation <br>
 DB_NAME="libsnap" <br>
 DB_USER="postgres" <br>
 DB_PASSWORD="root" <br>
