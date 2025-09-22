@@ -130,7 +130,7 @@ def ask_gemini():
 
     try:
         genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-pro')
+        model = genai.GenerativeModel('gemini-2.5-flash')
         prompt = f"""
         You are a PostgreSQL expert. Given the database schema below, convert the user's question into a valid PostgreSQL query.
         You must only generate a single, read-only SELECT statement. Do not generate UPDATE, INSERT, or DELETE statements.
