@@ -276,7 +276,7 @@ class KioskApp:
             api_key = os.getenv("GEMINI_API_KEY")
             if not api_key: raise ValueError("GEMINI_API_KEY not set in .env file")
             genai.configure(api_key=api_key)
-            vision_model = genai.GenerativeModel('gemini-pro-vision')
+            vision_model = genai.GenerativeModel('gemini-2.5-flash')
         except Exception as e:
             self.status_label.config(text=f"ERROR: Could not load model. {e}", fg="red"); return
 
