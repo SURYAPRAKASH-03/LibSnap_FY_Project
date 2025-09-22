@@ -1,8 +1,12 @@
 ## LibSnap - The Smart Library Assistant
 
-Welcome to LibSnap! This project is a complete self-service library kiosk system designed to solve the common problem of students forgetting to return books on time. It creates a digital record of borrowed books, provides a web dashboard for students to track their loans, and even includes an AI assistant to help query library data.
+LibSnap is a complete self-service library kiosk system designed to solve the common problem of students forgetting to return books on time. It creates a digital record of borrowed books, provides a web dashboard for students to track their loans, and even includes an AI assistant to help query library data.
 
 <img width="1920" height="1016" alt="image" src="https://github.com/user-attachments/assets/b1d81bf3-e366-44f9-9551-172646b3d404" />
+<img width="1065" height="722" alt="image" src="https://github.com/user-attachments/assets/6c66cf22-f72b-4a0a-9fc1-1fefb8bc40eb" />
+<img width="1919" height="674" alt="image" src="https://github.com/user-attachments/assets/c1a94f6c-a462-4d93-a159-3c82ec8c2242" />
+<img width="1099" height="390" alt="image" src="https://github.com/user-attachments/assets/c6f4d2dc-d3c4-443b-bf38-7b848e072a00" />
+
 
 
 ## Core Features
